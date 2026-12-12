@@ -19,6 +19,24 @@ An AI agent that helps commuters during live MRT disruptions. It is built with G
 | **Production deploy** | Runs on Agent Runtime with a SPIFFE-based agent identity and a least-privilege IAM role (`roles/aiplatform.reasoningEngineServiceAgent`) |
 | **Tests** | Unit tests for guardrails and Model Armor (mocked), plus live tests against the real Model Armor API |
 
+## 📸 Screenshots
+
+| Agent graph (tools used in green) | Session memory → home station |
+|---|---|
+| ![Agent graph](docs/screenshots/01-agent-graph.jpg) | ![Memory](docs/screenshots/04-memory-home-station.jpg) |
+| **NRIC redacted before reaching the model** | **Model Armor blocks prompt injection** |
+| ![NRIC redaction](docs/screenshots/06-nric-redacted.jpg) | ![Model Armor](docs/screenshots/07-model-armor-blocked.jpg) |
+| **Live agent on Agent Runtime + least-privilege IAM** | **9/9 tests passing** |
+| ![Live agent](docs/screenshots/10-live-agent-and-iam-role.jpg) | ![Tests](docs/screenshots/08-unit-tests-passed.jpg) |
+
+<details><summary>More screenshots</summary>
+
+![Route answer with tools](docs/screenshots/02-route-answer-with-tools.jpg)
+![Fare refund tool](docs/screenshots/05-fare-refund-tool.jpg)
+![Deployment successful](docs/screenshots/09-deployment-successful.jpg)
+
+</details>
+
 ## 🏗️ Architecture
 
 ```
